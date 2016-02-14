@@ -3,6 +3,3 @@
 `akten` is most certainly a work-in-progress, and is nowhere near ready for use. It is still (pretty much) in the design stage.
 
 However, the desired features of `akten` will be described in pages of their own.
-
-[*] `akten tex`
-* 
